@@ -1,1 +1,30 @@
-{"schema":1,"channels":{"stable":{},"beta":{}}}
+{
+  "channels": {
+    "stable": {},
+    "beta": {
+      "stock": {
+        "versionName": "0.5.0",
+        "variant": "stock",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.0/OpenGlasses-Stock-0.5.0-debug.apk",
+        "sha256": "6f265685faf79b317f0dbe0d90cf7f78aad6e395f0ba3147e66efff00f891397",
+        "minSdk": 31,
+        "size": 47709443,
+        "versionCode": 6,
+        "notes": "Adds in-app update checks, verified Stock/Lab downloads and Android install confirmation. Includes the existing media, AI and custom theme features. Development beta: physical glasses and installation testing remain pending.",
+        "packageName": "dev.openglasses.app"
+      },
+      "experimental": {
+        "versionName": "0.5.0",
+        "variant": "experimental",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.0/OpenGlasses-Lab-0.5.0-debug.apk",
+        "sha256": "f5c43af3c50062455dc727ed7d2765e0bc94bcd96a078c774bf62634550d9509",
+        "minSdk": 31,
+        "size": 47709955,
+        "versionCode": 6,
+        "notes": "Adds in-app update checks, verified Stock/Lab downloads and Android install confirmation. Includes the existing media, AI and custom theme features. Development beta: physical glasses and installation testing remain pending.",
+        "packageName": "dev.openglasses.app.experiment"
+      }
+    }
+  },
+  "schema": 1
+}
