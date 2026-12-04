@@ -3,26 +3,26 @@
     "stable": {},
     "beta": {
       "stock": {
-        "versionName": "0.5.0",
-        "variant": "stock",
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.0/OpenGlasses-Stock-0.5.0-debug.apk",
-        "sha256": "6f265685faf79b317f0dbe0d90cf7f78aad6e395f0ba3147e66efff00f891397",
+        "packageName": "dev.openglasses.app",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.1/OpenGlasses-Stock-0.5.1-debug.apk",
+        "size": 47295311,
+        "notes": "Adds a camera Stop button in Capture and fixes concurrent decoder calls that caused recording crashes. Device-tested with generated video on Pixel 10 Pro; sustained live-glasses testing remains pending.",
+        "sha256": "fa862325d9bcc6d88f255ba699316a4a8e0de7f2ce8979de0ed44ab54d1da8c1",
         "minSdk": 31,
-        "size": 47709443,
-        "versionCode": 6,
-        "notes": "Adds in-app update checks, verified Stock/Lab downloads and Android install confirmation. Includes the existing media, AI and custom theme features. Development beta: physical glasses and installation testing remain pending.",
-        "packageName": "dev.openglasses.app"
+        "variant": "stock",
+        "versionCode": 7,
+        "versionName": "0.5.1"
       },
       "experimental": {
-        "versionName": "0.5.0",
-        "variant": "experimental",
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.0/OpenGlasses-Lab-0.5.0-debug.apk",
-        "sha256": "f5c43af3c50062455dc727ed7d2765e0bc94bcd96a078c774bf62634550d9509",
+        "packageName": "dev.openglasses.app.experiment",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.1/OpenGlasses-Lab-0.5.1-debug.apk",
+        "size": 47295343,
+        "notes": "Adds a camera Stop button in Capture and fixes concurrent decoder calls that caused recording crashes. Device-tested with generated video on Pixel 10 Pro; sustained live-glasses testing remains pending.",
+        "sha256": "568bbbdcbf151110601e4e79f15637db871b27460bd60c04a50a8b85240c9c0b",
         "minSdk": 31,
-        "size": 47709955,
-        "versionCode": 6,
-        "notes": "Adds in-app update checks, verified Stock/Lab downloads and Android install confirmation. Includes the existing media, AI and custom theme features. Development beta: physical glasses and installation testing remain pending.",
-        "packageName": "dev.openglasses.app.experiment"
+        "variant": "experimental",
+        "versionCode": 7,
+        "versionName": "0.5.1"
       }
     }
   },
