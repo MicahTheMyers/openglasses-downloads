@@ -3,28 +3,29 @@
     "stable": {},
     "beta": {
       "stock": {
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.1/OpenGlasses-Stock-0.6.1-debug.apk",
+        "versionCode": 9,
         "minSdk": 31,
-        "versionCode": 8,
-        "sha256": "9db6acf0bae8fd27987d73f87ec984e6b0092bf4b5ed2aba1e6a73171bf1a6ba",
-        "notes": "Lab capture measured at 1080 x 1920 and approximately 59.7 fps with phone microphone audio. Improves preview and recording finalization. Studio effects may lower frame rate. Experimental beta tested on one setup.",
-        "variant": "stock",
-        "size": 47311695,
+        "versionName": "0.6.1",
         "packageName": "dev.openglasses.app",
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.0/OpenGlasses-Stock-0.6.0-debug.apk",
-        "versionName": "0.6.0"
+        "sha256": "1ef6fa4abefae6fdf756514c685d0b6fab1a91fdaf453383e71a572982f195e2",
+        "variant": "stock",
+        "size": 47780299,
+        "notes": "Fixes phone microphone recording and camera/audio clock alignment. Adds independent buffered microphone capture and drains queued audio before saving. Experimental beta; longer-recording validation is described in the release notes."
       },
       "experimental": {
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.1/OpenGlasses-Lab-0.6.1-debug.apk",
+        "versionCode": 9,
         "minSdk": 31,
-        "versionCode": 8,
-        "sha256": "eb886578b9db31a9ff91952011feba4a055c979cd514c26adeb00c8fdf245850",
-        "notes": "Lab capture measured at 1080 x 1920 and approximately 59.7 fps with phone microphone audio. Improves preview and recording finalization. Studio effects may lower frame rate. Experimental beta tested on one setup.",
-        "variant": "experimental",
-        "size": 47773623,
+        "versionName": "0.6.1",
         "packageName": "dev.openglasses.app.experiment",
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.0/OpenGlasses-Lab-0.6.0-debug.apk",
-        "versionName": "0.6.0"
+        "sha256": "6c948fa083ad10ce6e25b5840994dffb8aa3f25d037f55534edf06ec9393ccbe",
+        "variant": "experimental",
+        "size": 47782123,
+        "notes": "Fixes phone microphone recording and camera/audio clock alignment. Adds independent buffered microphone capture and drains queued audio before saving. Experimental beta; longer-recording validation is described in the release notes."
       }
     }
   },
   "schema": 1
 }
+
