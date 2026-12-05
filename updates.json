@@ -14,15 +14,15 @@
         "notes": "Fixes phone microphone recording and camera/audio clock alignment. Adds independent buffered microphone capture and drains queued audio before saving. Experimental beta; longer-recording validation is described in the release notes."
       },
       "experimental": {
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.1/OpenGlasses-Lab-0.6.1-debug.apk",
-        "versionCode": 9,
         "minSdk": 31,
-        "versionName": "0.6.1",
-        "packageName": "dev.openglasses.app.experiment",
-        "sha256": "6c948fa083ad10ce6e25b5840994dffb8aa3f25d037f55534edf06ec9393ccbe",
+        "size": 54811671,
+        "notes": "One OpenGlasses app with 1080p/60 in normal Capture settings. Adds Gemini Nano local chat/photo analysis, assistant name/personality, and offline voice requirements. Local inference and 1080p/60 capture verified on Pixel 10 Pro. Updates the former Lab installation in place.",
+        "versionName": "0.7.0",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.7.0/OpenGlasses-0.7.0-debug.apk",
+        "versionCode": 10,
         "variant": "experimental",
-        "size": 47782123,
-        "notes": "Fixes phone microphone recording and camera/audio clock alignment. Adds independent buffered microphone capture and drains queued audio before saving. Experimental beta; longer-recording validation is described in the release notes."
+        "sha256": "8819d8865ed5b83e0c763333d7575b2f64ab08a5d215bfb2c63ca83c3f65621e",
+        "packageName": "dev.openglasses.app.experiment"
       }
     }
   },
