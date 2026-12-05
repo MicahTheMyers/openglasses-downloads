@@ -3,26 +3,26 @@
     "stable": {},
     "beta": {
       "stock": {
-        "packageName": "dev.openglasses.app",
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.1/OpenGlasses-Stock-0.5.1-debug.apk",
-        "size": 47295311,
-        "notes": "Adds a camera Stop button in Capture and fixes concurrent decoder calls that caused recording crashes. Device-tested with generated video on Pixel 10 Pro; sustained live-glasses testing remains pending.",
-        "sha256": "fa862325d9bcc6d88f255ba699316a4a8e0de7f2ce8979de0ed44ab54d1da8c1",
         "minSdk": 31,
+        "versionCode": 8,
+        "sha256": "9db6acf0bae8fd27987d73f87ec984e6b0092bf4b5ed2aba1e6a73171bf1a6ba",
+        "notes": "Lab capture measured at 1080 x 1920 and approximately 59.7 fps with phone microphone audio. Improves preview and recording finalization. Studio effects may lower frame rate. Experimental beta tested on one setup.",
         "variant": "stock",
-        "versionCode": 7,
-        "versionName": "0.5.1"
+        "size": 47311695,
+        "packageName": "dev.openglasses.app",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.0/OpenGlasses-Stock-0.6.0-debug.apk",
+        "versionName": "0.6.0"
       },
       "experimental": {
-        "packageName": "dev.openglasses.app.experiment",
-        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.5.1/OpenGlasses-Lab-0.5.1-debug.apk",
-        "size": 47295343,
-        "notes": "Adds a camera Stop button in Capture and fixes concurrent decoder calls that caused recording crashes. Device-tested with generated video on Pixel 10 Pro; sustained live-glasses testing remains pending.",
-        "sha256": "568bbbdcbf151110601e4e79f15637db871b27460bd60c04a50a8b85240c9c0b",
         "minSdk": 31,
+        "versionCode": 8,
+        "sha256": "eb886578b9db31a9ff91952011feba4a055c979cd514c26adeb00c8fdf245850",
+        "notes": "Lab capture measured at 1080 x 1920 and approximately 59.7 fps with phone microphone audio. Improves preview and recording finalization. Studio effects may lower frame rate. Experimental beta tested on one setup.",
         "variant": "experimental",
-        "versionCode": 7,
-        "versionName": "0.5.1"
+        "size": 47773623,
+        "packageName": "dev.openglasses.app.experiment",
+        "url": "https://github.com/MicahTheMyers/openglasses-downloads/releases/download/v0.6.0/OpenGlasses-Lab-0.6.0-debug.apk",
+        "versionName": "0.6.0"
       }
     }
   },
